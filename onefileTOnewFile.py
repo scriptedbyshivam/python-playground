@@ -1,4 +1,4 @@
-# Write all content of a given file into a new file by skipping line number 5
+# Write all content of a given file into a new file by skipping line number 
 
 with open ("text.txt", 'r') as fp:
 
