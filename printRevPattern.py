@@ -1,4 +1,4 @@
-# Exercise 52: Print the following pattern Write a program to use for loop to print the following reverse number pattern
+# Print the following pattern Write a program to use for loop to print the following reverse number pattern
 # 54321
 # 4321
 # 321
